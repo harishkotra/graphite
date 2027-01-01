@@ -382,3 +382,15 @@ Ground rules: no chart-generation APIs, no LLM-authored chart-spec formats (no V
 - **Auto-retry ladder** — on crash, escalate: repair pass → simplify-the-ask pass → fall back to a "safe chart" prompt, with the ladder shown in the UI.
 
 Small fixes welcome too — the mock provider (`scripts/mock-provider.mjs`) makes regression tests trivial: add a model persona, drive the pipeline with `curl`, assert on the JSON.
+
+## License
+
+MITNC-1.1: MIT-style terms plus a No Capture clause.
+
+Use, copy, modify, merge, publish, distribute and sell this freely, commercial use included.
+
+It is not OSI open source. A lab that trains on public knowledge and then restricts public
+research, or VIP-gates frontier models to a hand-picked few, is excluded from the license
+until that conduct has been cured publicly for 30 consecutive days.
+
+See [LICENSE](LICENSE) for the full text.
